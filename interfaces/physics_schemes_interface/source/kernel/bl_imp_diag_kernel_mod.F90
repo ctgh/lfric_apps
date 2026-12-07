@@ -104,9 +104,9 @@ contains
     real(r_def), intent(in) :: taux(undf_w3)
     real(r_def), intent(in) :: tauy(undf_w3)
     real(r_def), intent(in) :: wetrho_in_w3(undf_w3)
-    real(r_def), intent(out) :: theta_star_surf(undf_2d)
-    real(r_def), intent(out) :: qv_star_surf(undf_2d)
-    real(r_def), intent(out) :: ustar_implicit(undf_2d)
+    real(r_def), intent(inout) :: theta_star_surf(undf_2d)
+    real(r_def), intent(inout) :: qv_star_surf(undf_2d)
+    real(r_def), intent(inout) :: ustar_implicit(undf_2d)
     real(r_def), intent(in) :: zh(undf_2d)
     real(r_def) :: taux_surf, tauy_surf, wm
     real(r_def) :: ftl_surf, fqw_surf, fb_surf

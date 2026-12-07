@@ -116,7 +116,7 @@ subroutine tl_poly1d_vert_w3_reconstruction_code(                &
   integer(kind=i_def), dimension(ndf_c),  intent(in) :: map_c
   integer(kind=i_def), dimension(ndf_w3), intent(in) :: map_w3
   integer(kind=i_def), intent(in)                    :: global_order
-  real(kind=r_def), dimension(undf_md), intent(out)  :: reconstruction
+  real(kind=r_def), dimension(undf_md), intent(inout)  :: reconstruction
   real(kind=r_def), dimension(undf_w3), intent(in)   :: tracer
   real(kind=r_def), dimension(undf_w3), intent(in)   :: ls_tracer
   real(kind=r_def), dimension(undf_c),  intent(in)   :: coeff

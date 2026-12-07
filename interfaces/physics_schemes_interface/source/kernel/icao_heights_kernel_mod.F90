@@ -82,7 +82,7 @@ contains
     integer(kind=i_def), intent(in), dimension(ndf) :: map
 
     ! Arguments (algorithm)
-    real(kind=r_def), intent(out), dimension(undf) :: icao_height
+    real(kind=r_def), intent(inout), dimension(undf) :: icao_height
     real(kind=r_def), intent(in), dimension(undf) :: pressure_field
     real(kind=r_def), intent(in) :: g_over_r
 

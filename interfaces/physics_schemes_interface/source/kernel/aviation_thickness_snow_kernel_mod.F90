@@ -102,9 +102,9 @@ contains
     integer(kind=i_def), intent(in), dimension(source_ndf) :: source_map
 
     ! Arguments (algorithm).
-    real(kind=r_def), intent(out), dimension(result_undf) :: thickness_850
-    real(kind=r_def), intent(out), dimension(result_undf) :: thickness_500
-    real(kind=r_def), intent(out), dimension(result_undf) :: snow_probability
+    real(kind=r_def), intent(inout), dimension(result_undf) :: thickness_850
+    real(kind=r_def), intent(inout), dimension(result_undf) :: thickness_500
+    real(kind=r_def), intent(inout), dimension(result_undf) :: snow_probability
     real(kind=r_def), intent(in), dimension(source_undf) :: plev_geopot
 
     ! Request flags.
